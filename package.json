@@ -47,7 +47,7 @@
     "ghost-cursor": "^1.4.1",
     "html2canvas": "^1.4.1",
     "jsdom": "^26.1.0",
-    "jspdf": "^3.0.1",
+    "jspdf": "^4.1.0",
     "multer": "^2.0.2",
     "nodemon": "^3.1.9",
     "openai": "^4.98.0",
